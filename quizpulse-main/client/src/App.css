@@ -1,0 +1,7 @@
+/*
+  Legacy styles removed - all design system styles are in theme.css (imported in main.jsx).
+  This file exists for backwards compatibility but is intentionally minimal.
+  If any page still relies on old class names, theme.css has legacy support section.
+*/
+
+/* No-op - theme.css handles all styling */
