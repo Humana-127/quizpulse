@@ -1,8 +1,6 @@
 -- QuizPulse Database Schema
 -- Run this in MySQL to create all tables
 
-CREATE DATABASE IF NOT EXISTS quizpulse;
-USE quizpulse;
 
 -- Users table
 CREATE TABLE IF NOT EXISTS users (
